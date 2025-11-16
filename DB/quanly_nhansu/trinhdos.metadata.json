@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"ma_trinh_do":{"$numberInt":"1"}},"name":"ma_trinh_do_1","background":true,"unique":true}],"uuid":"810e73b2168549deb5c5d2cf5116bcd8","collectionName":"trinhdos","type":"collection"}

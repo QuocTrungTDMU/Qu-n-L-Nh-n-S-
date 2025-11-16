@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"ma_quoc_tich":{"$numberInt":"1"}},"name":"ma_quoc_tich_1","background":true,"unique":true}],"uuid":"57fa2829e2ec4203a4d359fa32c1fc59","collectionName":"quoctiches","type":"collection"}

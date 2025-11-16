@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"ma_bang_cap":{"$numberInt":"1"}},"name":"ma_bang_cap_1","background":true,"unique":true}],"uuid":"2c4ee94820ff425386ac0c2004f89f33","collectionName":"bangcaps","type":"collection"}

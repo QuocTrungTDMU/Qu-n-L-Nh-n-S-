@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"ma_tinh_trang":{"$numberInt":"1"}},"name":"ma_tinh_trang_1","background":true,"unique":true}],"uuid":"17d9e9574d7a4794a83080bf561362bb","collectionName":"tinhtranghonnhans","type":"collection"}

@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"ma_loai_nv":{"$numberInt":"1"}},"name":"ma_loai_nv_1","background":true,"unique":true}],"uuid":"b55e1efd3afa413fbf1b9b775d465017","collectionName":"loai_nv","type":"collection"}
